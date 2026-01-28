@@ -1,6 +1,4 @@
-# BACNext
-
-👋🏻 Hello!
+## Hi there 👋
 
 我们是 BACNext 团队，致力于研究 bilibili 公开 API 接口的调用方式。
 
