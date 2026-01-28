@@ -14,6 +14,10 @@ If you'd like to join us, please send an email to `BACNext<at>protonmail<dot>com
 
 For legal or other inquiries, you may also contact us at `BACNext<at>protonmail<dot>com`.
 
+我们的 GPG 指纹是 `7A06 4523 68C2 6C9C 4D61  F2DE CC82 D6B2 998E DDB3`，已发布在 `keys.openpgp.org` 及 `keyserver.ubuntu.com`。
+
+Our GPG fingerprint is `7A06 4523 68C2 6C9C 4D61 F2DE CC82 D6B2 998E DDB3`, published on `keys.openpgp.org` and `keyserver.ubuntu.com`.
+
 本团队及项目与 BAC 项目无任何从属关系。
 
 This team and project have no affiliation with the BAC project.
